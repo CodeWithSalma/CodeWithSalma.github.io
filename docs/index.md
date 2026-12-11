@@ -1,5 +1,5 @@
 <!-- # Hi, I'm Salma 
-Automation Engineer | RPA Developer | UiPath Developer | Python & System Automation | Automation & System Reliability | Workload Automation | Technical Documentation | Manual Tester | Banking Experience
+Automation Engineer | RPA Developer | UiPath Developer | Python & System Automation | Automation & System Reliability | Workload Automation | Technical Documentation | QA Engineer | Banking Experience
 
 <figure markdown="span">
     ![Screenshot](img/Salma%20Pratiwi.png){ width="200" }
@@ -28,11 +28,11 @@ Automation-focused IT Operations Engineer with 5+ years of experience in managin
     </figcaption>
 
     <p class="hero-subtitle">
-      Automation Engineer | RPA | System Reliability | DevOps | Workload Automation | Technical Documentation | Manual Tester | Banking Experience
+      Automation Engineer | RPA | System Reliability | DevOps | Workload Automation | Technical Documentation | QA Engineer | Banking Experience
     </p>
 
     <p class="hero-description">
-      Automation-focused IT Operations Engineer with 5+ years of experience in managing mission-critical systems in a high-availability banking environment. Skilled in automating operational processes, supporting troubleshooting and incident resolution, improving system reliability, and optimizing operational workflows to reduce manual effort and improve efficiency. Currently expanding in Python, UiPath, Linux, Git, Docker, Kubernetes, Ansible, API testing, CI/CD, and technical documentation.
+      Automation-focused IT Operations Engineer with 5+ years of experience in managing mission-critical systems in a high-availability banking environment. Skilled in automating operational processes, supporting troubleshooting and incident resolution, improving system reliability, and optimizing operational workflows to reduce manual effort and improve efficiency. Currently expanding in Python, UiPath, Linux, Git, Docker, Kubernetes, Ansible, Manual testing, API testing, Automation testing, CI/CD, and technical documentation.
     </p>
 
     <!-- <div class="hero-actions">
@@ -61,7 +61,7 @@ Automation-focused IT Operations Engineer with 5+ years of experience in managin
 ???+ info "[ Download CV ]" 
     <figure markdown="span">
         <!-- <iframe src=pdf/Salma%20Pratiwi%20CV-Support.pdf width="700" height="500" style="border:none;"></iframe> -->
-          <a href="pdf/Salma%20Pratiwi%20CV-Support.pdf" target="_blank" style="padding: 10px 20px; background-color: #007bff; color: white; text-decoration: none; border-radius: 5px; display: inline-block;"> 📄 Download CV Salma Pratiwi </a>
+          <a href="pdf/Salma%20Pratiwi%20CV.pdf" target="_blank" style="padding: 10px 20px; background-color: #007bff; color: white; text-decoration: none; border-radius: 5px; display: inline-block;"> 📄 Download CV Salma Pratiwi </a>
     </figure>
 
 </div>
@@ -73,7 +73,7 @@ Automation-focused IT Operations Engineer with 5+ years of experience in managin
 - [01 — UiPath Invoice Processing](projects/rpa/uipath.md)<br>RPA · Document Automation
 - [02 — Vendor Invoice Management Portal](projects/rpa/vendor.md)<br>Web Development · API · MongoDB
 - [03 — DevOps Homelab](projects/devops/localdevops.md)<br>Linux · Ansible · Docker · CI/CD
-<!-- - [04 — API Test Automation]()<br>Python · pytest · Postman · GitHub Actions -->
+- [04 — Mobile Automation Android](projects/qa/mobile-mydemoapp.md)<br>API Testing · Katalon · Postman
 
 </div>
 
@@ -99,11 +99,11 @@ Automation-focused IT Operations Engineer with 5+ years of experience in managin
   <span class="tech-tag automation">Workload Automation</span>
 </div>
 
-## Currently Learning
+<!-- ## Currently Learning
 
 <div class="grid cards" markdown>
 
 - :simple-selenium: : Selenium
-- :simple-jenkins: : Jenkins
+- :simple-jenkins: : Jenkins -->
 
 </div>

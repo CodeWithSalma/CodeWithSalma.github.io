@@ -63,7 +63,12 @@ nav:
   - Home: index.md
   - Projects:
       - Projects Overview: projects/index.md
-      # - QA & Test Automation: projects/qa/index.md
+      - QA & Test Automation: 
+        - Manual Testing SauceDemo: projects/qa/manual-saucedemo.md
+        - API Testing Restful-Booker: projects/qa/api-restful-booker.md
+        - Mobile Automation Android: projects/qa/mobile-mydemoapp.md
+        - Katalon to Playwright: projects/qa/playwright-saucedemo.md
+        - Web Automation Katalon: projects/qa/katalon-saucedemo.md
       - RPA & Automation: 
         - UiPath Invoice Processing Automation: projects/rpa/uipath.md
         - Vendor Invoice Management Portal: projects/rpa/vendor.md
